@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Shamlan the African Grey</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #f0f8ff;
+}
+header {
+    background: #1b4965;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+nav {
+    background: #62b6cb;
+    padding: 10px;
+    text-align: center;
+}
+nav a {
+    margin: 10px;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+section {
+    margin: 20px;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+}
+img {
+    width: 100%;
+    border-radius: 10px;
+}
+button {
+    padding: 10px;
+    margin-top: 10px;
+}
+</style>
+
+<script>
+function checkQuiz() {
+    let score = 0;
+
+    if(document.getElementById("q1").value == "correct") score++;
+    if(document.getElementById("q2").value == "correct") score++;
+
+    document.getElementById("result").innerHTML =
+    "Your score: " + score + "/2";
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>Shamlan the African Grey</h1>
+<p>Care, Communication & Conservation</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#diet">Diet</a>
+<a href="#intelligence">Intelligence</a>
+<a href="#enrichment">Enrichment</a>
+<a href="#health">Health</a>
+<a href="#conservation">Conservation</a>
+<a href="#quiz">Quiz</a>
+</nav>
+
+<section id="home">
+<h2>Home</h2>
+<p>This website teaches everything about African Grey parrots, including care, intelligence, and conservation.</p>
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8e/Psittacus_erithacus_-perching_on_tray-8.jpg">
+<p><i>African Grey Parrot</i></p>
+</section>
+
+<section id="about">
+<h2>About Shamlan</h2>
+<p>Shamlan is my African Grey parrot. He is very intelligent and learns words like “حلو”. Training him helped me understand parrots better.</p>
+</section>
+
+<section id="diet">
+<h2>Diet & Nutrition</h2>
+
+<h3>Safe Foods</h3>
+<ul>
+<li>Carrots</li>
+<li>Broccoli</li>
+<li>Apples (no seeds)</li>
+</ul>
+
+<h3>Unsafe Foods</h3>
+<ul>
+<li>Chocolate</li>
+<li>Avocado</li>
+<li>Caffeine</li>
+</ul>
+
+<p>Learn more:
+<a href="https://lafeber.com/pet-birds/species/african-grey/" target="_blank">Lafeber Care Guide</a>
+</p>
+
+</section>
+
+<section id="intelligence">
+<h2>Communication & Intelligence</h2>
+<p>African Greys are one of the smartest birds. They can mimic sounds and sometimes understand words.</p>
+
+<p>Watch this video:</p>
+<iframe width="100%" height="300"
+src="https://www.youtube.com/embed/7yGOgs_UlEc">
+</iframe>
+
+</section>
+
+<section id="enrichment">
+<h2>Enrichment & Toys</h2>
+<ul>
+<li>Puzzle toys</li>
+<li>Training sessions</li>
+<li>Social time</li>
+</ul>
+<p>These prevent boredom and improve mental health.</p>
+</section>
+
+<section id="health">
+<h2>Health & Safety</h2>
+<ul>
+<li>Loss of appetite</li>
+<li>Feather plucking</li>
+<li>Unusual behavior</li>
+</ul>
+</section>
+
+<section id="conservation">
+<h2>Conservation</h2>
+
+<p>African Greys are endangered due to illegal trade and habitat loss.</p>
+
+<h3>How to Help:</h3>
+<ul>
+<li>Do not buy wild-caught birds</li>
+<li>Support conservation organizations</li>
+<li>Spread awareness</li>
+</ul>
+
+</section>
+
+<section id="quiz">
+<h2>Quiz</h2>
+
+<p>1. What is a major threat?</p>
+<select id="q1">
+<option>Choose</option>
+<option value="correct">Illegal trade</option>
+<option>Rain</option>
+</select>
+
+<p>2. Which food is unsafe?</p>
+<select id="q2">
+<option>Choose</option>
+<option>Carrot</option>
+<option value="correct">Chocolate</option>
+</select>
+
+<br>
+<button onclick="checkQuiz()">Submit</button>
+
+<p id="result"></p>
+
+</section>
+
+<footer>
+<p>Created by Mohammed Khaled | MYP Personal Project</p>
+</footer>
+
+</body>
+</html>
